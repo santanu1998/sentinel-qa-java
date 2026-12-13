@@ -1,5 +1,0 @@
-Bucket: LOCATOR_DRIFT
-Probable cause: A selector was healed during this test, so the page markup changed.
-Suggested actions:
- - Element 'First name': replace By.cssSelector: [data-test='firstName'] with By.id: first-name
- - Update the page object and remove the stale fallback.
